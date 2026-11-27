@@ -1,0 +1,13 @@
+# Initial environment; pin exact versions after testing.
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+shap
+streamlit
+joblib
+pydantic
+python-dotenv
+sentence-transformers
+faiss-cpu
